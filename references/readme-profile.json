@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 162｜Storybook Illustration on White Cutout: redraws the most recognisable subject of a photo as a childlike, textured picture-book illustration — naive shapes, flat colour blocks with oil-pastel, crayon or coloured-pencil grain, slightly wobbly hand-drawn lines — set on one irregular hand-cut white paper backing of uneven width (not a uniform white outline), like a sticker or paper puppet. Warm, soft palette of 2–4 colours from the photo, a small stamp-sized subject in very large whitespace and a few short words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-162 or asks for picture-book, crayon-textured sticker or white cut-out illustration from a photo.",
-  "short_description": "白衬剪纸绘本志：把照片主角画成蜡笔质感的童趣绘本小图，垫上一整块手剪白纸",
+  "short_description": "宽白边纸片·油画棒平涂·手工小纸偶：把照片主角画成蜡笔质感的童趣绘本小图，垫上一整块手剪白纸",
   "zh-CN": {
-    "name": "白衬剪纸绘本志",
+    "name": "宽白边纸片·油画棒平涂·手工小纸偶",
+    "old_name": "白衬剪纸绘本志",
+    "open": "咔嚓几剪刀，油画棒画片带着不规则白边落下来。贴到米白纸上，空处点几笔涂鸦。",
+    "points": [
+      {
+        "title": "白云穿上了天空的蓝",
+        "text": "笑脸白云那张，云正张开黑手臂飘着。原图当背景的蓝，改去涂在云身上，云顶和右侧还留着暖白。天空的蓝换去当云底色，白纸底衬里才显出这朵云。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "小海鸥飞出了白纸边",
+        "text": "水边老人和海鸥那张，白纸底衬没把东西框成一块。人和头顶两只大鸟包在一张白纸里，左边小海鸥却断了出去。它另占一小块，鸟群的远近就拉开了。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "别写等宽白描边，要写「不规则白纸底衬」，边缘宽窄不一。不匀的纸边能把色块托离底纸。换画一碗拉面也管用，白纸包住面碗，纸外点两笔热气就行。",
+    "trick_prompt": "油画棒颗粒手绘，扁平稚拙色块带毛边；主体包宽窄不一的手剪白纸底衬，贴在米白纸上，留白处点几笔涂鸦。",
+    "when": "轮廓清楚、颜色鲜亮的照片：街边小店、推车路人、水面上的鸟。",
     "tagline": "把照片主角画成蜡笔质感的童趣绘本小图，背后垫一块手剪的白纸。",
     "look": "照片里最好认的主体被画成稚拙的绘本造型：扁平色块，带油画棒、蜡笔或彩铅的颗粒感，线条略抖、有粗细变化。主体外面围着一整块不规则的白色剪纸底衬，宽窄不一、边缘自然起伏，不是一圈等宽白边，看上去像贴纸或纸偶。颜色从照片里取 2–4 种，调成奶油黄、橙红、焦糖棕、柔粉、暖绿这类温暖讨喜的颜色。主体很小，周围是大片留白，配一两句简短的字。",
     "traits": [
