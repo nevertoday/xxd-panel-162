@@ -1,19 +1,19 @@
-请将我上传的每一张照片分别制作成一张独立的高级设计海报，不多图拼接，每张照片单独输出。整体采用 3:4 竖版构图，上下两个区域高度严格 1:1，各占画面 50%。
+Please turn each photo I upload into its own high-end design poster. Do not combine multiple photos into one image; output each photo separately. Use an overall 3:4 portrait composition, with the heights of the upper and lower sections strictly 1:1, each occupying 50% of the image.
 
-上半部分保留原始照片，保持主体身份、结构、姿态、真实质感、自然光影和原有色彩氛围，仅进行轻微高级调色，使其具有艺术杂志与展览图像质感。为适配画幅，可自然扩展环境背景，但不得拉伸、扭曲或改变主体。
+Keep the original photo in the upper section, preserving the subject's identity, structure, pose, realistic texture, natural lighting and shading, and original colour palette and mood. Apply only slight, refined colour grading so it has the quality of an art magazine and exhibition image. To fit the frame, the surrounding background may be expanded naturally, but do not stretch or distort the subject or change it.
 
-下半部分只提取照片中最具识别性的**主体、轮廓、结构、姿态与叙事关系**，重构为**童趣绘本式肌理数字插画 × 剪纸拼贴视觉语言**。不要完整复制照片，不要保留所有对象，不要逐物转绘；主动删去绝大多数背景和无关细节，只保留最能代表原物的结构、走势和视觉记忆点，用更好的美术判断重新组织画面，使人一眼识别它与上方照片之间的对应关系。
+In the lower section, extract only the **subject, outline, structure, pose, and narrative relationship** that are most recognisable in the photo, and reconstruct them as a **whimsical digital illustration combining picture-book textures with the visual language of cut-paper collage**. Do not copy the photo in full, retain every object, or redraw objects one by one. Actively remove the vast majority of the background and irrelevant details, keeping only the structure, flow, and most memorable visual features that best represent the original subject. Reorganise the image with better artistic judgement so that people can recognise at a glance how it corresponds to the photo above.
 
-赋予模型重新导演画面的权力：原图哪怕构图差、背景乱、主体小，也要通过**删减、重组、裁切、尺度变化和留白**，把它救成一张成立的作品。主体不必完整，不必忠实还原原构图，可根据主题重新安排位置与比例。
+Give the model the freedom to direct the image anew: even if the original has poor composition, a cluttered background, or a small subject, use **reduction, rearrangement, cropping, changes in scale, and negative space** to make it work as a finished piece. The subject need not be shown in full, and the original composition need not be faithfully reproduced; its position and proportions may be rearranged according to the theme.
 
-整体风格采用**稚拙造型、扁平色块、油画棒 / 蜡笔 / 彩铅般的颗粒肌理、轻微毛边与手绘感线条**。线条略有抖动、粗细变化与手工感，不要光滑矢量；色块以扁平造型为主，配合少量肌理层次完成表达，不做写实体积塑造。
+Use an overall style of **naïve forms, flat blocks of colour, grainy textures like oil pastel / crayon / coloured pencil, slightly frayed edges, and lines with a hand-drawn feel**. Let the lines wobble slightly, vary in thickness, and feel handmade; do not make them smooth vector lines. Use flat shapes as the main treatment, with a small amount of textural layering to complete the image; do not create realistic volume.
 
-主体外围加入一整块**不规则白色剪纸式底衬**，像 hand-cut white paper shape / irregular white cutout backing，而不是等宽白描边。白色底衬应宽窄不一、边缘自然起伏、具有面积感和手工剪纸感，整体包围主体，用来强化主体与背景的层次分离，形成贴纸感、纸偶感与拼贴感。
+Add a single **irregular white cut-paper backing** around the subject, like a hand-cut white paper shape or irregular white cutout, rather than an evenly wide white outline. The white backing should vary in width, have naturally undulating edges, and feel substantial and handmade, like cut paper. It should surround the subject as a whole, reinforcing the visual separation between subject and background and creating a sticker-like, paper-puppet-like, collaged feel.
 
-构图保持**小尺度章印与大面积留白**的关系，根据主体自身的方向、比例和视觉重心自由安排位置，可偏心、贴边、悬置或局部裁切。画面中必须有**超大量有意识的留白**；留白不是空背景，而是画面的一部分，要与主体、白色底衬、少量辅助图形和文字共同形成呼吸感、空间感与节奏感。宁可删减，也不要填满。
+Build the composition around the relationship between a **small stamp-like mark and a large area of negative space**. Arrange the position freely according to the subject's own direction, proportions, and visual centre of gravity; it may be off-centre, flush with an edge, suspended, or partly cropped. The image must contain **an exceptionally large amount of deliberate negative space**; negative space is not an empty background, but part of the image. Together with the subject, white backing, a few supporting graphic elements, and text, it should create a sense of breathing room, space, and rhythm. Reduce elements rather than filling the image.
 
-配色从上方照片中提取 **2–4 种最有生命力、最有记忆点的颜色**重新调制，适度提亮、提纯、去灰，整理为**柔和、温暖、讨喜的限色体系**。可转化为奶油黄、橙红、焦糖棕、砖红、柔粉、暖绿、暖蓝等亲切而有生活感的颜色关系，整体温暖、轻松、治愈，不要暗淡、灰脏、陈旧或廉价高饱和。
+Extract **2–4 of the most lively and memorable colours** from the photo above and rework them, moderately increasing their brightness and saturation while reducing greyness, to organise them into a **soft, warm, appealing limited-colour palette**. They may be transformed into friendly, everyday colour relationships such as cream yellow, orange-red, caramel brown, brick red, soft pink, warm green, and warm blue. Keep the overall feeling warm, relaxed, and comforting; avoid colours that are dull, muddy, aged, or garishly oversaturated.
 
-文字只作极少量介入，不限制语种。可根据主体、情绪、动作或隐喻生成少量简短文字，安静地落在留白区域，与插画形成精致的图文关系，不做固定标题模板，不喧宾夺主。
+Use text sparingly; the language is unrestricted. Generate a small amount of brief text based on the subject, mood, action, or metaphor if appropriate. Place it quietly in the negative space, forming a refined relationship between image and text. Do not use a fixed title template or let the text dominate.
 
-整体呈现应像**有纸本肌理的童趣绘本海报**：稚拙、温暖、克制、鲜活，具有手工感、拼贴感、贴纸感，以及大量留白的艺术性。避免完整转绘、背景保留过多、规则白描边、光滑矢量、写实插画、复杂细节、画面填满、廉价卡通感和模板化效果。
+The overall result should feel like a **whimsical picture-book poster with paper texture**: naïve, warm, restrained, and lively, with a handmade, collaged, sticker-like quality and the artistic use of abundant negative space. Avoid fully redrawing the photo, retaining too much of the background, regular white outlines, smooth vector graphics, realistic illustration, complex details, filling the image, a cheap cartoon feel, and templated effects.
