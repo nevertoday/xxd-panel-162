@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 162"
   short_description: "宽白边纸片·油画棒平涂·手工小纸偶：把照片主角画成蜡笔质感的童趣绘本小图，垫上一整块手剪白纸"
-  default_prompt: "Use $xxd-panel-162 to turn my photo into Storybook Illustration on White Cutout artwork."
+  default_prompt: "Use $xxd-panel-162 to turn my photo into Wide White Paper Edge artwork."

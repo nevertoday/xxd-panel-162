@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 162｜Storybook Illustration on White Cutout: redraws the most recognisable subject of a photo as a childlike, textured picture-book illustration — naive shapes, flat colour blocks with oil-pastel, crayon or coloured-pencil grain, slightly wobbly hand-drawn lines — set on one irregular hand-cut white paper backing of uneven width (not a uniform white outline), like a sticker or paper puppet. Warm, soft palette of 2–4 colours from the photo, a small stamp-sized subject in very large whitespace and a few short words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-162 or asks for picture-book, crayon-textured sticker or white cut-out illustration from a photo.",
+  "skill_description": "XXD Panel 162｜Wide White Paper Edge · Flat Oil Pastel · Little Paper Puppet: redraws the most recognisable subject of a photo as a childlike, textured picture-book illustration — naive shapes, flat colour blocks with oil-pastel, crayon or coloured-pencil grain, slightly wobbly hand-drawn lines — set on one irregular hand-cut white paper backing of uneven width (not a uniform white outline), like a sticker or paper puppet. Warm, soft palette of 2–4 colours from the photo, a small stamp-sized subject in very large whitespace and a few short words. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-162 or asks for picture-book, crayon-textured sticker or white cut-out illustration from a photo. Formerly Storybook Illustration on White Cutout.",
   "short_description": "宽白边纸片·油画棒平涂·手工小纸偶：把照片主角画成蜡笔质感的童趣绘本小图，垫上一整块手剪白纸",
   "zh-CN": {
     "name": "宽白边纸片·油画棒平涂·手工小纸偶",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Storybook Illustration on White Cutout",
+    "name": "Wide White Paper Edge · Flat Oil Pastel · Little Paper Puppet",
+    "old_name": "Storybook Illustration on White Cutout",
+    "open": "A few snips, and an oil pastel picture drops into place with an irregular white edge. Stick it on cream paper, then add a few doodles in the open space.",
+    "points": [
+      {
+        "title": "The cloud wears the sky's blue",
+        "text": "The smiling white cloud floats with its black arms spread wide. The blue that was the background in the photo is brushed onto the cloud instead, while its top and right side stay warm white. Now the sky's blue serves as the cloud's base colour, and the cloud shows up against the white paper backing.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "The little seagull flies past the paper edge",
+        "text": "In the picture of the person by the water and the seagulls, the white paper backing doesn't box everything into one shape. The person and the two large birds overhead sit inside one piece of white paper, while a little seagull on the left breaks away. Giving it a small piece of its own brings out the depth within the flock.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "Don't ask for a white outline of even width. Ask for an “irregular white paper backing”, with edges that vary in width. The uneven paper edge makes the colour block look as if it's lifted off the background. It works for a bowl of ramen too: wrap the bowl in white paper, then add a couple of wisps of steam outside the paper.",
+    "trick_prompt": "Hand-drawn oil pastel grain, flat naïve shapes with rough edges; the subject is surrounded by a hand-cut white paper backing of uneven width, stuck on cream paper, with a few doodles in the open space.",
+    "when": "Photos with clear outlines and bright colours: a street-side shop, a passer-by with a cart, or birds on the water.",
     "tagline": "Draws the star of your photo as a crayon-textured picture-book figure on a hand-cut white paper backing.",
     "look": "The most recognisable subject is drawn in naive picture-book shapes: flat colour blocks with the grain of oil pastel, crayon or coloured pencil, and lines that wobble a little and change weight. Around it sits one irregular hand-cut white paper backing, wider in some places and narrower in others with gently uneven edges, not a uniform white outline, so it reads like a sticker or a paper puppet. Two to four colours from the photo become warm, friendly tones such as cream yellow, orange-red, caramel brown, soft pink and warm green. The subject is small in a large white space, with one or two short lines of text.",
     "traits": [
@@ -63,15 +80,32 @@
     ]
   },
   "ja": {
-    "name": "白い切り紙台紙の絵本イラスト",
-    "tagline": "写真の主役をクレヨンの質感がある素朴な絵本の絵にし、手で切った白い紙を下に敷きます。",
+    "name": "幅広の白縁・オイルパステルのベタ塗り・手作りの紙人形",
+    "old_name": "白い切り紙台紙の絵本イラスト",
+    "open": "はさみを数回入れると、オイルパステルで描いた絵が、不ぞろいな白い縁を残して切り抜かれます。生成りの紙に貼り、余白に落書きを少し添えます。",
+    "points": [
+      {
+        "title": "白い雲に空の青",
+        "text": "笑顔の雲の作例では、雲が黒い腕を広げて浮かんでいます。元の写真では背景だった青を雲に塗り、雲の上部と右側にはあたたかな白を残しています。空の青を雲の下地にすると、白い紙の台紙の上に雲がくっきり浮かびます。",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "カモメが白い縁から飛び出す",
+        "text": "水辺の人とカモメの作例では、白い紙の縁が絵をひとまとまりに囲い込んでいません。人と頭上の大きな鳥2羽は1枚の白い紙に収まり、左側の小さなカモメだけは離れています。別の小さな紙片に分けたことで、鳥たちの遠近感が出ています。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "幅が均一な白い縁取りではなく、「不ぞろいな白い紙の台紙」と書きます。縁の幅がそろっていないと、色の面が下の紙から浮いて見えます。ラーメンを描くときにも使えます。ラーメンの丼を白い紙で包み、紙の外に湯気を少し描けば十分です。",
+    "trick_prompt": "オイルパステルの粒子感がある手描き、毛羽立った縁のある平面的で素朴な色面；モチーフを幅が不ぞろいな手切りの白い紙の台紙で囲み、生成りの紙に貼る。余白に落書きを少し添える。",
+    "when": "輪郭がはっきりしていて、色が鮮やかな写真。街角の小さな店、荷車を押す通行人、水面の鳥など。",
+    "tagline": "写真の主役を、クレヨンのざらついた質感を生かした童話絵本風の小さな絵に描き、手で切った白い紙を後ろに添えます。",
     "look": "写真でいちばん目立つ主役を、素朴な絵本の形で描きます。平らな色面にオイルパステル、クレヨン、色鉛筆の粒子があり、線は少し揺れて太さも変わります。そのまわりを、幅が場所によって違い縁がゆるやかに波打つ一枚の白い切り紙の台紙が囲み、均一な白い縁取りではなく、ステッカーや紙人形のように見えます。色は写真から二〜四色を取り、クリームイエロー、朱色、キャラメルブラウン、やわらかなピンク、温かい緑のような親しみやすい色にします。主役は小さく、まわりは広い余白で、短い言葉が一、二行入ります。",
     "traits": [
-      "素朴な絵本",
-      "クレヨンの粒子",
+      "童話絵本風",
+      "クレヨンのざらついた質感",
       "白い切り紙の台紙",
-      "暖色の限られた色",
-      "小さな主役と余白"
+      "暖色に絞った配色",
+      "小さなスタンプと広い余白"
     ],
     "good": [
       "かわいく輪郭のはっきりした主役：子ども、子犬、うさぎ、アイスクリーム",
@@ -85,15 +119,32 @@
     ]
   },
   "ko": {
-    "name": "흰 오려낸 종이 받침의 그림책",
-    "tagline": "사진 속 주인공을 크레용 질감의 천진한 그림책 그림으로 그리고, 손으로 오린 흰 종이를 받칩니다.",
+    "name": "넓은 흰 테두리 · 오일 파스텔 평면 채색 · 수제 종이 인형",
+    "old_name": "흰 오려낸 종이 받침의 그림책",
+    "open": "싹둑싹둑 몇 번 가위질하면, 오일 파스텔로 그린 조각이 들쭉날쭉한 흰 테두리를 두른 채 잘려 나와요. 미색 종이에 붙이고, 빈 곳에는 낙서를 몇 번 더해요.",
+    "points": [
+      {
+        "title": "하늘의 파랑을 입은 흰 구름",
+        "text": "웃는 얼굴 구름 그림에서는 구름이 검은 팔을 활짝 벌리고 떠 있어요. 원래 배경이던 파랑을 구름에 칠하고, 구름 꼭대기와 오른쪽에는 따뜻한 흰색을 남겼어요. 하늘의 파랑이 구름의 밑색이 되면서, 흰 종이 받침 위로 구름이 드러나요.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "흰 종이 가장자리 밖으로 난 작은 갈매기",
+        "text": "물가의 노인과 갈매기 그림에서는 흰 종이 받침이 장면을 한 덩어리로 가두지 않아요. 사람과 머리 위의 큰 새 두 마리는 한 장의 흰 종이로 감싸고, 왼쪽의 작은 갈매기는 작은 흰 종이 조각에 따로 담았어요. 작은 갈매기가 따로 자리를 잡아 새 무리의 원근감이 살아나요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "폭이 일정한 흰 외곽선을 쓰지 말고 '불규칙한 흰 종이 받침'이라고 적어 보세요. 가장자리 폭이 들쭉날쭉하면 색면이 바탕 종이에서 살짝 떠 보여요. 라면 한 그릇을 그릴 때도 잘 맞아요. 흰 종이로 그릇을 감싸고, 종이 바깥에 김을 두어 번 그리면 돼요.",
+    "trick_prompt": "오일 파스텔의 알갱이 질감이 살아 있는 손그림, 가장자리가 거친 납작하고 투박한 색면; 주위에 폭이 들쭉날쭉한 손으로 오린 흰 종이 받침을 두르고 미색 종이에 붙여, 빈 곳에는 낙서 몇 획을 더함.",
+    "when": "윤곽이 또렷하고 색이 선명한 사진에 써 보세요. 길가의 작은 가게, 손수레를 미는 행인, 물 위의 새 같은 장면이 잘 어울려요.",
+    "tagline": "사진 속 주인공을 크레용 질감의 아기자기한 그림책 그림으로 그리고, 뒤에 손으로 오린 흰 종이를 덧대요.",
     "look": "사진에서 가장 알아보기 쉬운 주인공을 천진한 그림책 형태로 그립니다. 평평한 색면에 오일 파스텔, 크레용, 색연필의 입자가 있고, 선은 조금 떨리며 굵기가 달라집니다. 그 둘레를 폭이 곳곳마다 다르고 가장자리가 자연스럽게 물결치는 흰 오린 종이 받침 한 장이 감싸는데, 일정한 흰 테두리가 아니라 스티커나 종이 인형처럼 보입니다. 색은 사진에서 두세 가지, 많게는 네 가지를 골라 크림 노랑, 주황빛 빨강, 캐러멜 갈색, 연분홍, 따뜻한 초록 같은 정겨운 색으로 바꿉니다. 주인공은 작고 주변은 넓은 여백이며, 짧은 글이 한두 줄 들어갑니다.",
     "traits": [
-      "천진한 그림책",
-      "크레용 입자",
-      "흰 오린 종이 받침",
-      "따뜻한 제한 색",
-      "작은 도장과 여백"
+      "아기자기한 그림책 그림",
+      "크레용의 알갱이감",
+      "흰 종이를 오려 만든 배경 종이",
+      "따뜻한 색으로 제한한 팔레트",
+      "작은 도장과 넓은 여백"
     ],
     "good": [
       "귀엽고 윤곽이 분명한 주인공: 아이, 강아지, 토끼, 아이스크림",
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "رسم قصصي على قصاصة ورق بيضاء",
-    "tagline": "يرسم بطل صورتك كشخصية من كتاب أطفال بملمس أقلام الشمع، فوق قصاصة ورق بيضاء مقصوصة باليد.",
+    "name": "قصاصة بحافة بيضاء عريضة · باستيل زيتي مسطح · دمية ورقية يدوية",
+    "old_name": "رسم قصصي على قصاصة ورق بيضاء",
+    "open": "بضع قصّات بالمقص، فتسقط قصاصة مرسومة بالباستيل الزيتي، تحيط بها حافة بيضاء غير منتظمة. تُلصق على ورق بلون العاج، ثم تُضاف بضع خربشات في المساحة الفارغة.",
+    "points": [
+      {
+        "title": "السحاب الأبيض يرتدي زرقة السماء",
+        "text": "في صورة السحابة البيضاء ذات الوجه المبتسم، تفتح السحابة ذراعيها السوداوين وهي تطفو. انتقل أزرق السماء من الخلفية إلى السحابة، وبقي أعلاها وجانبها الأيمن بلون أبيض دافئ. صار الأزرق قاعدةً للسحابة، فبدت بارزة فوق الورق بلون العاج، داخل البطانة البيضاء.",
+        "sample": "sample-08.png"
+      },
+      {
+        "title": "نورس صغير يخرج من حافة الورق",
+        "text": "في صورة الشخص المسن وطيور النورس قرب الماء، لم تحبس بطانة الورق الأبيض العناصر داخل كتلة واحدة. احتوت قصاصة بيضاء واحدة الشخص وطائرَي النورس الكبيرين فوق رأسه، بينما خرج نورس صغير عند اليسار من حدود البطانة البيضاء. صار له مساحة صغيرة مستقلة، فاتسع الإحساس بالمسافة بين الطيور.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "لا تكتب «خطاً أبيض موحّد العرض»، بل اكتب «بطانة ورقية بيضاء غير منتظمة»؛ فعرض الحافة يتغير من موضع إلى آخر. تساعد حافة الورق غير المتساوية على رفع الكتل اللونية عن الورقة الخلفية. وتنفع الحيلة أيضاً عند رسم وعاء رامن: أحط الوعاء بورق أبيض، وأضف بضع لمسات توحي بالبخار خارج الورقة.",
+    "trick_prompt": "ملمس يدوي محبّب بالباستيل الزيتي، كتل لونية مسطحة وبسيطة ذات حواف خشنة؛ العنصر الرئيسي محاط ببطانة ورقية بيضاء مقصوصة يدوياً، يتفاوت عرضها، وملتصقة بورق بلون العاج، مع بضع خربشات في المساحة الفارغة.",
+    "when": "صور ذات ملامح واضحة وألوان زاهية: متجر صغير على جانب الشارع، شخص يدفع عربة، وطيور فوق سطح الماء.",
+    "tagline": "يحوّل بطل صورتك إلى رسم صغير بطابع مرح لكتاب مصوّر للأطفال، بملمس حُبيبي بالألوان الشمعية، فوق قصاصة ورقية بيضاء مقصوصة يدوياً.",
     "look": "يُرسم أوضح عنصر في الصورة بأشكال بسيطة كأنها من كتاب مصوّر للأطفال: مساحات لونية مسطّحة بحبيبات الباستيل الزيتي أو أقلام الشمع أو الأقلام الملوّنة، وخطوط ترتجف قليلاً وتتغير سماكتها. تحيط به قصاصة ورق بيضاء واحدة غير منتظمة، أعرض في مواضع وأضيق في أخرى وحوافها متموجة برفق، وليست حدّاً أبيض متساوي العرض، فيبدو كملصق أو دمية ورقية. تتحول لونان إلى أربعة ألوان من الصورة إلى درجات دافئة ودودة مثل الأصفر الكريمي والأحمر البرتقالي والبني الكراميل والوردي الناعم والأخضر الدافئ. العنصر صغير وسط فراغ أبيض واسع، مع سطر أو سطرين من نص قصير.",
     "traits": [
-      "أسلوب كتب الأطفال",
-      "حبيبات أقلام الشمع",
-      "قاعدة ورق أبيض مقصوص",
+      "طابع مرح لكتاب مصوّر للأطفال",
+      "ملمس حُبيبي بالألوان الشمعية",
+      "قصاصة ورقية بيضاء",
       "ألوان دافئة محدودة",
-      "ختم صغير وفراغ واسع"
+      "ختم صغير ومساحة بيضاء واسعة"
     ],
     "good": [
       "عناصر لطيفة واضحة الحدود: طفل، جرو، أرنب، مخروط مثلجات",

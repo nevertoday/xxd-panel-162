@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 162｜Storybook Illustration on White Cutout
+# XXD Panel 162｜Wide White Paper Edge · Flat Oil Pastel · Little Paper Puppet
 
 **Draws the star of your photo as a crayon-textured picture-book figure on a hand-cut white paper backing.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A few snips, and an oil pastel picture drops into place with an irregular white edge. Stick it on cream paper, then add a few doodles in the open space.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-08.png" alt="The cloud wears the sky&#x27;s blue"><br><strong>The cloud wears the sky's blue</strong><br>The smiling white cloud floats with its black arms spread wide. The blue that was the background in the photo is brushed onto the cloud instead, while its top and right side stay warm white. Now the sky's blue serves as the cloud's base colour, and the cloud shows up against the white paper backing.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="The little seagull flies past the paper edge"><br><strong>The little seagull flies past the paper edge</strong><br>In the picture of the person by the water and the seagulls, the white paper backing doesn't box everything into one shape. The person and the two large birds overhead sit inside one piece of white paper, while a little seagull on the left breaks away. Giving it a small piece of its own brings out the depth within the flock.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Don't ask for a white outline of even width. Ask for an “irregular white paper backing”, with edges that vary in width. The uneven paper edge makes the colour block look as if it's lifted off the background. It works for a bowl of ramen too: wrap the bowl in white paper, then add a couple of wisps of steam outside the paper.
+
+Copy this line:
+
+> Hand-drawn oil pastel grain, flat naïve shapes with rough edges; the subject is surrounded by a hand-cut white paper backing of uneven width, stuck on cream paper, with a few doodles in the open space.
+
+**When to use it:** Photos with clear outlines and bright colours: a street-side shop, a passer-by with a cart, or birds on the water.
+
+**Formerly:** Storybook Illustration on White Cutout<br>**Keywords:** Picture-book style · Crayon grain · White cut-paper backing · Warm limited palette · Small stamp, wide space
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 162 prompt.
 
-- **What it looks like:** The most recognisable subject is drawn in naive picture-book shapes: flat colour blocks with the grain of oil pastel, crayon or coloured pencil, and lines that wobble a little and change weight. Around it sits one irregular hand-cut white paper backing, wider in some places and narrower in others with gently uneven edges, not a uniform white outline, so it reads like a sticker or a paper puppet. Two to four colours from the photo become warm, friendly tones such as cream yellow, orange-red, caramel brown, soft pink and warm green. The subject is small in a large white space, with one or two short lines of text.
-- **Keywords:** Picture-book style · Crayon grain · White cut-paper backing · Warm limited palette · Small stamp, wide space
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
